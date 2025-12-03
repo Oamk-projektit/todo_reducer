@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "TodoList",
+    "slug": "todo-webhydrid",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "sdkVersion": "51.0.0",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.oamk.todowebhydrid"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
